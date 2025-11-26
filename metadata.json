@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Image Spark AI",
+  "description": "A web application that leverages the Gemini API to generate stunning images from user-provided text prompts. Experience the power of AI to turn your creative ideas into visual art.",
+  "requestFramePermissions": []
+}
